@@ -1,10 +1,11 @@
 # Hi, I'm Deepak Reddy Kilaru 👋
 
-Software Engineer with 4+ years of experience building scalable backend systems using Java, Spring Boot, Microservices, SQL/NoSQL databases, AWS, and distributed architectures.
+Software Engineer with 4+ years of experience building scalable backend systems using Java, Python, Spring Boot, Microservices, SQL/NoSQL databases, AWS, and distributed architectures.
 
 ## Core Technologies
 
 - Java 17
+- Python
 - Spring Boot
 - Hibernate
 - PostgreSQL
