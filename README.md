@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Deepak Reddy Kilaru 👋
 
-<!--
-**deepakreddy21-art/deepakreddy21-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer with 4+ years of experience building scalable backend systems using Java, Spring Boot, Microservices, SQL/NoSQL databases, AWS, and distributed architectures.
 
-Here are some ideas to get you started:
+## Core Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java 17
+- Spring Boot
+- Hibernate
+- PostgreSQL
+- MongoDB
+- Kafka
+- AWS
+- Docker
+- Kubernetes
+- JWT
+- OAuth2
+
+## What I Build
+
+- Enterprise Backend Systems
+- Cloud Native Applications
+- Event Driven Architectures
+- Workflow Automation
+- AI-Assisted Products
+
+## Featured Projects
+
+### Compliance Copilot
+AI-assisted compliance platform helping organizations automate policy validation and compliance workflows.
+
+### Turbo Auto Rentals
+Cloud-native reservation platform supporting booking and inventory workflows.
+
+### Ride Platform
+Real-time transportation platform leveraging event-driven architecture and distributed services.
+
+## Currently Exploring
+
+- Distributed Systems
+- System Design
+- Backend Architecture
+- AI-Assisted Development
+- Cloud Engineering
